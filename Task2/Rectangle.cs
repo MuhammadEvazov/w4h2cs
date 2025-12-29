@@ -4,9 +4,10 @@ namespace Task2;
 
 public class Rectangle : Shape
 {
-    private double _width {get;set;}
+    private double _width { get; set; }
 
-    private double _length {get;set;}
+    private double _length { get; set; }
+    
     public Rectangle(string color, double width, double length) : base(color)
     {
         _width = width;
@@ -21,6 +22,6 @@ public class Rectangle : Shape
 
     public override double Perimeter()
     {
-        return 2 * (_width * _length);
+        return 2 * (_width + _length);
     }
 }
